@@ -1,0 +1,44 @@
+{
+  "name": "code-doc-test-generator",
+  "version": "1.0.0",
+  "description": "Automated code documentation and test generation powered by IBM Bob IDE",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "analyze": "node src/index.js analyze",
+    "generate-tests": "node src/index.js generate-tests",
+    "generate-docs": "node src/index.js generate-docs",
+    "process": "node src/index.js process",
+    "test": "node --test tests/**/*.test.js",
+    "test:watch": "node --test --watch tests/**/*.test.js",
+    "lint": "eslint src/**/*.js",
+    "format": "prettier --write \"src/**/*.js\" \"tests/**/*.js\"",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "documentation",
+    "testing",
+    "automation",
+    "ibm-bob",
+    "code-analysis",
+    "hackathon"
+  ],
+  "author": "IBM Bob Dev Day Hackathon Team",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "glob": "^10.3.10"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
